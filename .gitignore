@@ -1,0 +1,13 @@
+.DS_Store
+.Trashes
+*.swp
+*~.nib
+*.pbxuser
+DerivedData/
+build/
+xcuserdata/
+
+
+*.icloud
+
+*.d
